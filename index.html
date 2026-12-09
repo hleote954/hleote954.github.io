@@ -14,7 +14,7 @@
       <h1 class="station-title">🌤️ Bemposta Weather Station</h1>
       <p class="station-subtitle">Real-time weather monitoring and statistics</p>
     </div>
-    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-09 15:24:04</span></div>
+    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-09 15:39:16</span></div>
   </div>
 </header>
 <main class="page-main">
@@ -32,15 +32,15 @@
 </tr>
 <tr>
 <td>Temperature</td>
-<td style="background-color: #00FF76;"><span style="">19.0 C</span></td>
+<td style="background-color: #00FF73;"><span style="">19.1 C</span></td>
 </tr>
 <tr>
 <td>Rel. Humidity</td>
-<td>57 %</td>
+<td>56 %</td>
 </tr>
 <tr>
 <td>Dew Point</td>
-<td>14.2 C</td>
+<td>14.1 C</td>
 </tr>
 <tr>
 <td>Accum. precipitation</td>
@@ -48,19 +48,19 @@
 </tr>
 <tr>
 <td>Wind dir.</td>
-<td>SW</td>
+<td>WSW</td>
 </tr>
 <tr>
 <td>Wind speed</td>
-<td>3.6 km/h</td>
+<td>7.2 km/h</td>
 </tr>
 <tr>
 <td>Wind gust</td>
-<td>3.6 km/h  <img src="images/Symbol_wind_speed_01.png" alt="SW" title="SW" style="width:20px;height:20px;transform:rotate(315deg);"/></td>
+<td>7.92 km/h  <img src="images/Symbol_wind_speed_01.png" alt="WSW" title="WSW" style="width:20px;height:20px;transform:rotate(338deg);"/></td>
 </tr>
 <tr>
 <td>Log date</td>
-<td>2026-12-09 15:22:39</td>
+<td>2026-12-09 15:38:39</td>
 </tr>
 <tr>
 <td>Battery OK</td>
@@ -180,7 +180,7 @@ new Chart("hourlyTempChart",
       }
     },
     {
-      data: [11.3,10.9,10.0,9.4,9.2,9.4,9.6,9.0,9.0,8.8,8.6,8.5,8.4,8.1,8.1,7.9,8.2,9.1,10.2,9.8,9.2,11.4,11.8,11.9,12.3,11.6,11.3,11.1,10.5,9.6,8.7,8.3,8.2,7.8,7.7,7.4,7.3,7.2,7.0,7.1,7.6,9.0,10.3,9.9,9.4,9.7,10.5,10.9],
+      data: [11.3,10.9,10.0,9.4,9.2,9.4,9.6,9.0,9.0,8.8,8.6,8.5,8.4,8.1,8.1,7.9,8.2,9.1,10.2,9.8,9.2,11.4,11.8,11.9,12.3,11.6,11.3,11.1,10.5,9.6,8.7,8.3,8.2,7.8,7.7,7.4,7.3,7.2,7.0,7.1,7.6,9.0,10.3,9.9,9.4,9.7,10.5,10.7],
       borderColor: "cyan",
       label: "Dew Point (C)",
       hidden: true,
@@ -216,7 +216,7 @@ new Chart("hourlyHumidityChart",
     labels: xLabels,
     datasets: [
     {
-      data: [65,74,73,74,78,81,81,84,86,86,86,86,86,87,86,88,84,79,69,58,51,59,62,62,66,76,83,86,88,89,89,84,84,87,86,87,91,90,90,91,85,77,68,56,51,53,57,60],
+      data: [65,74,73,74,78,81,81,84,86,86,86,86,86,87,86,88,84,79,69,58,51,59,62,62,66,76,83,86,88,89,89,84,84,87,86,87,91,90,90,91,85,77,68,56,51,53,57,59],
       borderColor: "cyan",
       label: "Rel. Humidity (%)",
       yAxisID: 'y1',
@@ -224,7 +224,7 @@ new Chart("hourlyHumidityChart",
       fill: false
     },
     {
-      data: [9.96,9.76,9.23,8.90,8.83,8.97,9.03,8.75,8.72,8.63,8.52,8.49,8.41,8.26,8.23,8.14,8.27,8.76,9.31,9.03,8.64,9.99,10.24,10.30,10.61,10.23,10.12,9.98,9.65,9.13,8.60,8.36,8.27,8.09,8.06,7.91,7.86,7.81,7.70,7.74,7.97,8.69,9.36,9.04,8.73,8.92,9.40,9.66],
+      data: [9.96,9.76,9.23,8.90,8.83,8.97,9.03,8.75,8.72,8.63,8.52,8.49,8.41,8.26,8.23,8.14,8.27,8.76,9.31,9.03,8.64,9.99,10.24,10.30,10.61,10.23,10.12,9.98,9.65,9.13,8.60,8.36,8.27,8.09,8.06,7.91,7.86,7.81,7.70,7.74,7.97,8.69,9.36,9.04,8.73,8.92,9.40,9.52],
       borderColor: "blue",
       label: "Abs. Humidity (g/m3)",
       yAxisID: 'y2',
@@ -299,7 +299,7 @@ new Chart("hourlyWindChart",
     labels: xLabels,
     datasets: [
     {
-      data: [2.0,0.7,0.4,0.0,0.0,0.2,0.7,0.1,0.3,0.1,0.1,1.0,0.5,0.4,0.9,1.1,2.1,3.9,4.1,3.9,2.3,5.4,5.6,4.2,2.5,0.7,0.1,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.2,0.7,2.7,0.5,0.0,0.4,0.2,0.3,2.9,2.1,3.1,5.1,6.2,5.5],
+      data: [2.0,0.7,0.4,0.0,0.0,0.2,0.7,0.1,0.3,0.1,0.1,1.0,0.5,0.4,0.9,1.1,2.1,3.9,4.1,3.9,2.3,5.4,5.6,4.2,2.5,0.7,0.1,0.1,0.1,0.0,0.0,0.0,0.0,0.0,0.2,0.7,2.7,0.5,0.0,0.4,0.2,0.3,2.9,2.1,3.1,5.1,6.2,5.2],
       borderColor: "green",
       label: "Average",
       yAxisID: 'y1',
@@ -329,7 +329,7 @@ new Chart("hourlyWindChart",
       },
       rotation: function(context, options) {
         try {
-          const xPointRotation = [248,292,292,45,45,45,68,68,68,68,68,68,68,68,45,45,68,68,68,45,158,158,180,202,202,180,180,180,180,202,180,248,90,90,45,45,68,68,45,68,22,68,68,68,202,202,202,248];
+          const xPointRotation = [248,292,292,45,45,45,68,68,68,68,68,68,68,68,45,45,68,68,68,45,158,158,180,202,202,180,180,180,180,202,180,248,90,90,45,45,68,68,45,68,22,68,68,68,202,202,202,202];
           const index = context.dataIndex;
           return xPointRotation[index] + 90;
         } catch (e) {
@@ -355,7 +355,7 @@ new Chart("hourlyWindChart",
             afterLabel: function (context) {
               try {
                 const index = context.dataIndex;
-                const xDirection = ["WSW","WNW","WNW","NE","NE","NE","ENE","ENE","ENE","ENE","ENE","ENE","ENE","ENE","NE","NE","ENE","ENE","ENE","NE","SSE","SSE","S","SSW","SSW","S","S","S","S","SSW","S","WSW","E","E","NE","NE","ENE","ENE","NE","ENE","NNE","ENE","ENE","ENE","SSW","SSW","SSW","WSW"];
+                const xDirection = ["WSW","WNW","WNW","NE","NE","NE","ENE","ENE","ENE","ENE","ENE","ENE","ENE","ENE","NE","NE","ENE","ENE","ENE","NE","SSE","SSE","S","SSW","SSW","S","S","S","S","SSW","S","WSW","E","E","NE","NE","ENE","ENE","NE","ENE","NNE","ENE","ENE","ENE","SSW","SSW","SSW","SSW"];
                 return 'Direction: ' + xDirection[index];
               } catch (e) {
                 console.log(e);
@@ -389,7 +389,7 @@ new Chart("windPrevalenceChart",
     labels: xLabels,
     datasets: [
     {
-      data: [0,4,14,32,1,1,1,4,9,18,9,8,1,0,0,0],
+      data: [0,4,13,31,1,1,1,4,9,18,9,8,1,1,0,0],
       borderColor: "magenta",
       label: "Wind prevalence (%)",
       tension: 0.4,
@@ -1528,7 +1528,7 @@ new Chart("yearlyTempChart",
 </tr>
 <tr>
 <td>WiFi signal</td>
-<td>Link:55. Level:-55. Noise:-256</td>
+<td>Link:50. Level:-60. Noise:-256</td>
 </tr>
 <tr>
 <td>CPU temperature</td>
