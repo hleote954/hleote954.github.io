@@ -14,7 +14,7 @@
       <h1 class="station-title">🌤️ Bemposta Weather Station</h1>
       <p class="station-subtitle">Real-time weather monitoring and statistics</p>
     </div>
-    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-11 01:12:05</span></div>
+    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-11 01:27:29</span></div>
   </div>
 </header>
 <main class="page-main">
@@ -32,15 +32,15 @@
 </tr>
 <tr>
 <td>Temperature</td>
-<td style="background-color: #000AFF;"><span style="color: #ffffff;">7.8 C</span></td>
+<td style="background-color: #000DFF;"><span style="color: #ffffff;">7.9 C</span></td>
 </tr>
 <tr>
 <td>Rel. Humidity</td>
-<td>78 %</td>
+<td>79 %</td>
 </tr>
 <tr>
 <td>Dew Point</td>
-<td>7.2 C</td>
+<td>7.3 C</td>
 </tr>
 <tr>
 <td>Accum. precipitation</td>
@@ -48,7 +48,7 @@
 </tr>
 <tr>
 <td>Wind dir.</td>
-<td>NW</td>
+<td>N</td>
 </tr>
 <tr>
 <td>Wind speed</td>
@@ -56,11 +56,11 @@
 </tr>
 <tr>
 <td>Wind gust</td>
-<td>0.0 km/h  <img src="images/Symbol_wind_speed_01.png" alt="NW" title="NW" style="width:20px;height:20px;transform:rotate(405deg);"/></td>
+<td>0.0 km/h  <img src="images/Symbol_wind_speed_01.png" alt="N" title="N" style="width:20px;height:20px;transform:rotate(90deg);"/></td>
 </tr>
 <tr>
 <td>Log date</td>
-<td>2026-12-11 01:12:05</td>
+<td>2026-12-11 01:25:41</td>
 </tr>
 <tr>
 <td>Battery OK</td>
@@ -224,7 +224,7 @@ new Chart("hourlyHumidityChart",
       fill: false
     },
     {
-      data: [8.06,7.91,7.86,7.81,7.70,7.74,7.97,8.69,9.36,9.04,8.73,8.92,9.39,9.28,9.69,9.06,8.77,8.47,8.21,7.87,7.46,7.29,7.17,7.01,7.07,7.00,7.12,7.04,7.02,6.98,7.13,7.55,8.02,7.51,7.69,8.06,8.93,8.73,8.81,8.29,7.86,8.11,8.07,7.69,7.33,7.11,6.48,6.42],
+      data: [8.06,7.91,7.86,7.81,7.70,7.74,7.97,8.69,9.36,9.04,8.73,8.92,9.39,9.28,9.69,9.06,8.77,8.47,8.21,7.87,7.46,7.29,7.17,7.01,7.07,7.00,7.12,7.04,7.02,6.98,7.13,7.55,8.02,7.51,7.69,8.06,8.93,8.73,8.81,8.29,7.86,8.11,8.07,7.69,7.33,7.11,6.48,6.40],
       borderColor: "blue",
       label: "Abs. Humidity (g/m3)",
       yAxisID: 'y2',
@@ -329,7 +329,7 @@ new Chart("hourlyWindChart",
       },
       rotation: function(context, options) {
         try {
-          const xPointRotation = [45,45,68,68,45,68,22,68,68,68,158,202,202,202,292,292,270,337,315,315,315,315,315,315,45,68,68,22,45,45,292,68,68,158,158,158,202,202,225,248,292,292,315,292,292,292,315,315];
+          const xPointRotation = [45,45,68,68,45,68,22,68,68,68,158,202,202,202,292,292,270,337,315,315,315,315,315,315,45,68,68,22,45,45,292,68,68,158,158,158,202,202,225,248,292,292,315,292,292,292,315,0];
           const index = context.dataIndex;
           return xPointRotation[index] + 90;
         } catch (e) {
@@ -355,7 +355,7 @@ new Chart("hourlyWindChart",
             afterLabel: function (context) {
               try {
                 const index = context.dataIndex;
-                const xDirection = ["NE","NE","ENE","ENE","NE","ENE","NNE","ENE","ENE","ENE","SSE","SSW","SSW","SSW","WNW","WNW","W","NNW","NW","NW","NW","NW","NW","NW","NE","ENE","ENE","NNE","NE","NE","WNW","ENE","ENE","SSE","SSE","SSE","SSW","SSW","SW","WSW","WNW","WNW","NW","WNW","WNW","WNW","NW","NW"];
+                const xDirection = ["NE","NE","ENE","ENE","NE","ENE","NNE","ENE","ENE","ENE","SSE","SSW","SSW","SSW","WNW","WNW","W","NNW","NW","NW","NW","NW","NW","NW","NE","ENE","ENE","NNE","NE","NE","WNW","ENE","ENE","SSE","SSE","SSE","SSW","SSW","SW","WSW","WNW","WNW","NW","WNW","WNW","WNW","NW","N"];
                 return 'Direction: ' + xDirection[index];
               } catch (e) {
                 console.log(e);
@@ -389,7 +389,7 @@ new Chart("windPrevalenceChart",
     labels: xLabels,
     datasets: [
     {
-      data: [0,2,6,13,1,0,2,11,9,13,6,7,4,14,10,1],
+      data: [0,2,5,12,1,0,2,10,9,12,6,7,4,16,13,1],
       borderColor: "magenta",
       label: "Wind prevalence (%)",
       tension: 0.4,
@@ -1528,11 +1528,11 @@ new Chart("yearlyTempChart",
 </tr>
 <tr>
 <td>WiFi signal</td>
-<td>Link:50. Level:-60. Noise:-256</td>
+<td>Link:56. Level:-54. Noise:-256</td>
 </tr>
 <tr>
 <td>CPU temperature</td>
-<td>+34.3°C</td>
+<td>+34.9°C</td>
 </tr>
 </table>
 </section>
