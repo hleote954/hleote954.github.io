@@ -14,7 +14,7 @@
       <h1 class="station-title">🌤️ Bemposta Weather Station</h1>
       <p class="station-subtitle">Real-time weather monitoring and statistics</p>
     </div>
-    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-11 04:28:07</span></div>
+    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-11 04:43:31</span></div>
   </div>
 </header>
 <main class="page-main">
@@ -32,7 +32,7 @@
 </tr>
 <tr>
 <td>Temperature</td>
-<td style="background-color: #0000C5;"><span style="color: #ffffff;">5.8 C</span></td>
+<td style="background-color: #0000BB;"><span style="color: #ffffff;">5.5 C</span></td>
 </tr>
 <tr>
 <td>Rel. Humidity</td>
@@ -40,7 +40,7 @@
 </tr>
 <tr>
 <td>Dew Point</td>
-<td>5.6 C</td>
+<td>5.3 C</td>
 </tr>
 <tr>
 <td>Accum. precipitation</td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
 <td>Log date</td>
-<td>2026-12-11 04:28:06</td>
+<td>2026-12-11 04:42:30</td>
 </tr>
 <tr>
 <td>Battery OK</td>
@@ -161,7 +161,7 @@ new Chart("hourlyTempChart",
     labels: xLabels,
     datasets: [
     {
-      data: [8.8,8.5,8.4,10.0,12.9,16.2,18.8,19.8,19.6,19.2,19.0,19.7,15.9,14.0,12.9,12.4,11.5,10.7,10.5,9.9,9.5,9.7,8.9,9.0,8.8,8.7,8.3,9.8,12.2,16.0,18.3,18.4,18.2,18.1,18.0,17.5,14.9,13.1,11.8,11.1,10.4,10.2,8.9,7.9,7.4,6.3,5.8,5.7],
+      data: [8.8,8.5,8.4,10.0,12.9,16.2,18.8,19.8,19.6,19.2,19.0,19.7,15.9,14.0,12.9,12.4,11.5,10.7,10.5,9.9,9.5,9.7,8.9,9.0,8.8,8.7,8.3,9.8,12.2,16.0,18.3,18.4,18.2,18.1,18.0,17.5,14.9,13.1,11.8,11.1,10.4,10.2,8.9,7.9,7.4,6.3,5.8,5.8],
       borderColor: "blue",
       label: "Temperature (C)",
       yAxisID: 'y1',
@@ -174,7 +174,7 @@ new Chart("hourlyTempChart",
             // This case happens on initial chart load
             return;
           }
-          minValue = 5.7;
+          minValue = 5.8;
           maxValue = 19.8;
           return getGradient(ctx, chartArea, minValue, maxValue);
       }
@@ -224,7 +224,7 @@ new Chart("hourlyHumidityChart",
       fill: false
     },
     {
-      data: [7.81,7.70,7.74,7.97,8.69,9.36,9.04,8.73,8.92,9.39,9.28,9.69,9.06,8.77,8.47,8.21,7.87,7.46,7.29,7.17,7.01,7.07,7.00,7.12,7.04,7.02,6.98,7.13,7.55,8.02,7.51,7.69,8.06,8.93,8.73,8.81,8.29,7.86,8.11,8.07,7.69,7.33,7.11,6.48,6.35,6.37,6.36,6.35],
+      data: [7.81,7.70,7.74,7.97,8.69,9.36,9.04,8.73,8.92,9.39,9.28,9.69,9.06,8.77,8.47,8.21,7.87,7.46,7.29,7.17,7.01,7.07,7.00,7.12,7.04,7.02,6.98,7.13,7.55,8.02,7.51,7.69,8.06,8.93,8.73,8.81,8.29,7.86,8.11,8.07,7.69,7.33,7.11,6.48,6.35,6.37,6.36,6.36],
       borderColor: "blue",
       label: "Abs. Humidity (g/m3)",
       yAxisID: 'y2',
@@ -389,7 +389,7 @@ new Chart("windPrevalenceChart",
     labels: xLabels,
     datasets: [
     {
-      data: [0,2,4,10,1,0,2,10,9,12,6,7,4,17,14,1],
+      data: [0,2,4,10,1,0,2,10,8,12,6,6,3,18,17,1],
       borderColor: "magenta",
       label: "Wind prevalence (%)",
       tension: 0.4,
@@ -1528,11 +1528,11 @@ new Chart("yearlyTempChart",
 </tr>
 <tr>
 <td>WiFi signal</td>
-<td>Link:49. Level:-61. Noise:-256</td>
+<td>Link:56. Level:-54. Noise:-256</td>
 </tr>
 <tr>
 <td>CPU temperature</td>
-<td>+34.9°C</td>
+<td>+34.3°C</td>
 </tr>
 </table>
 </section>
