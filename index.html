@@ -14,7 +14,7 @@
       <h1 class="station-title">🌤️ Bemposta Weather Station</h1>
       <p class="station-subtitle">Real-time weather monitoring and statistics</p>
     </div>
-    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-15 05:07:14</span></div>
+    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-15 05:22:19</span></div>
   </div>
 </header>
 <main class="page-main">
@@ -32,7 +32,7 @@
 </tr>
 <tr>
 <td>Temperature</td>
-<td style="background-color: #0011FF;"><span style="color: #ffffff;">8.0 C</span></td>
+<td style="background-color: #0006FF;"><span style="color: #ffffff;">7.7 C</span></td>
 </tr>
 <tr>
 <td>Rel. Humidity</td>
@@ -40,7 +40,7 @@
 </tr>
 <tr>
 <td>Dew Point</td>
-<td>7.9 C</td>
+<td>7.6 C</td>
 </tr>
 <tr>
 <td>Accum. precipitation</td>
@@ -60,7 +60,7 @@
 </tr>
 <tr>
 <td>Log date</td>
-<td>2026-12-15 05:07:07</td>
+<td>2026-12-15 05:22:19</td>
 </tr>
 <tr>
 <td>Battery OK</td>
@@ -68,7 +68,7 @@
 </tr>
 <tr>
 <td>Min. Temperature today</td>
-<td>7.9 C</td>
+<td>7.7 C</td>
 </tr>
 <tr>
 <td>Max. Temperature today</td>
@@ -161,7 +161,7 @@ new Chart("hourlyTempChart",
     labels: xLabels,
     datasets: [
     {
-      data: [8.4,8.3,8.3,10.4,13.7,16.6,17.5,18.2,18.3,17.8,17.1,14.7,13.8,13.6,12.7,11.2,10.5,9.8,9.2,9.1,8.2,7.7,7.5,7.5,7.7,7.5,9.2,10.5,13.7,16.8,17.8,17.5,17.8,18.2,17.3,15.0,14.0,12.5,11.3,10.3,9.4,9.2,8.7,8.3,8.1,8.2,8.4,8],
+      data: [8.4,8.3,8.3,10.4,13.7,16.6,17.5,18.2,18.3,17.8,17.1,14.7,13.8,13.6,12.7,11.2,10.5,9.8,9.2,9.1,8.2,7.7,7.5,7.5,7.7,7.5,9.2,10.5,13.7,16.8,17.8,17.5,17.8,18.2,17.3,15.0,14.0,12.5,11.3,10.3,9.4,9.2,8.5,8.3,8.1,8.2,8.4,7.9],
       borderColor: "blue",
       label: "Temperature (C)",
       yAxisID: 'y1',
@@ -180,7 +180,7 @@ new Chart("hourlyTempChart",
       }
     },
     {
-      data: [7.8,7.7,7.7,9.0,11.0,11.9,12.4,12.6,13.0,13.1,13.0,12.4,12.2,12.0,11.2,10.1,9.5,9.0,8.6,8.5,7.6,7.1,6.9,6.8,6.8,6.6,7.5,8.3,9.9,11.5,11.5,11.5,12.0,12.4,12.6,11.9,11.5,10.8,10.1,9.3,8.5,8.3,7.8,7.4,7.3,7.4,7.6,7.4],
+      data: [7.8,7.7,7.7,9.0,11.0,11.9,12.4,12.6,13.0,13.1,13.0,12.4,12.2,12.0,11.2,10.1,9.5,9.0,8.6,8.5,7.6,7.1,6.9,6.8,6.8,6.6,7.5,8.3,9.9,11.5,11.5,11.5,12.0,12.4,12.6,11.9,11.5,10.8,10.1,9.3,8.5,8.3,7.6,7.4,7.3,7.4,7.6,7.3],
       borderColor: "cyan",
       label: "Dew Point (C)",
       hidden: true,
@@ -224,7 +224,7 @@ new Chart("hourlyHumidityChart",
       fill: false
     },
     {
-      data: [8.13,8.10,8.10,8.78,9.93,10.42,10.73,10.85,11.12,11.21,11.18,10.85,10.70,10.60,10.11,9.41,9.09,8.79,8.57,8.52,8.03,7.78,7.69,7.61,7.61,7.52,7.94,8.34,9.21,10.16,10.14,10.13,10.45,10.74,10.91,10.51,10.26,9.79,9.39,8.98,8.51,8.37,8.12,7.92,7.88,7.94,8.03,7.93],
+      data: [8.13,8.10,8.10,8.78,9.93,10.42,10.73,10.85,11.12,11.21,11.18,10.85,10.70,10.60,10.11,9.41,9.09,8.79,8.57,8.52,8.03,7.78,7.69,7.61,7.61,7.52,7.94,8.34,9.21,10.16,10.14,10.13,10.45,10.74,10.91,10.51,10.26,9.79,9.39,8.98,8.51,8.37,8.03,7.92,7.88,7.94,8.03,7.90],
       borderColor: "blue",
       label: "Abs. Humidity (g/m3)",
       yAxisID: 'y2',
@@ -389,7 +389,7 @@ new Chart("windPrevalenceChart",
     labels: xLabels,
     datasets: [
     {
-      data: [1,2,11,19,4,2,7,29,14,9,0,1,0,1,0,0],
+      data: [2,1,29,43,4,0,2,7,3,2,0,6,0,0,0,0],
       borderColor: "magenta",
       label: "Wind prevalence (%)",
       tension: 0.4,
@@ -1528,11 +1528,11 @@ new Chart("yearlyTempChart",
 </tr>
 <tr>
 <td>WiFi signal</td>
-<td>Link:56. Level:-54. Noise:-256</td>
+<td>Link:47. Level:-63. Noise:-256</td>
 </tr>
 <tr>
 <td>CPU temperature</td>
-<td>+35.4°C</td>
+<td>+34.3°C</td>
 </tr>
 </table>
 </section>
