@@ -14,7 +14,7 @@
       <h1 class="station-title">🌤️ Bemposta Weather Station</h1>
       <p class="station-subtitle">Real-time weather monitoring and statistics</p>
     </div>
-    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-20 00:03:52</span></div>
+    <div class="header-timestamp">Last updated: <span class="timestamp">2026-12-20 00:17:46</span></div>
   </div>
 </header>
 <main class="page-main">
@@ -32,15 +32,15 @@
 </tr>
 <tr>
 <td>Temperature</td>
-<td style="background-color: #009CFF;"><span style="color: #ffffff;">12.1 C</span></td>
+<td style="background-color: #00A6FF;"><span style="color: #ffffff;">12.4 C</span></td>
 </tr>
 <tr>
 <td>Rel. Humidity</td>
-<td>86 %</td>
+<td>84 %</td>
 </tr>
 <tr>
 <td>Dew Point</td>
-<td>11.4 C</td>
+<td>11.5 C</td>
 </tr>
 <tr>
 <td>Accum. precipitation</td>
@@ -48,19 +48,19 @@
 </tr>
 <tr>
 <td>Wind dir.</td>
-<td>NW</td>
+<td>WNW</td>
 </tr>
 <tr>
 <td>Wind speed</td>
-<td>1.8 km/h</td>
+<td>9.0 km/h</td>
 </tr>
 <tr>
 <td>Wind gust</td>
-<td>1.8 km/h  <img src="images/Symbol_wind_speed_01.png" alt="NW" title="NW" style="width:20px;height:20px;transform:rotate(405deg);"/></td>
+<td>9.0 km/h  <img src="images/Symbol_wind_speed_01.png" alt="WNW" title="WNW" style="width:20px;height:20px;transform:rotate(382deg);"/></td>
 </tr>
 <tr>
 <td>Log date</td>
-<td>2026-12-20 00:03:39</td>
+<td>2026-12-20 00:17:39</td>
 </tr>
 <tr>
 <td>Battery OK</td>
@@ -68,19 +68,19 @@
 </tr>
 <tr>
 <td>Min. Temperature today</td>
-<td>12.0 C</td>
+<td>12.1 C</td>
 </tr>
 <tr>
 <td>Max. Temperature today</td>
-<td>19.1 C</td>
+<td>12.4 C</td>
 </tr>
 <tr>
 <td>Max. Wind Speed today</td>
-<td>34.2 km/h</td>
+<td>10.4 km/h</td>
 </tr>
 <tr>
 <td>Precipitation today</td>
-<td style="background-color: #E8E8FF;"><span style="">2.8 mm</span></td>
+<td style=""><span style="">0.0 mm</span></td>
 </tr>
 </table>
     </div>
@@ -161,7 +161,7 @@ new Chart("hourlyTempChart",
     labels: xLabels,
     datasets: [
     {
-      data: [9.0,8.8,9.2,10.5,14.0,14.7,14.9,16.2,16.7,17.2,17.5,17.6,17.4,16.9,17.2,16.7,15.9,15.6,15.4,15.1,15.3,15.3,15.8,16.2,16.4,16.1,16.1,16.3,16.5,15.8,15.6,15.3,15.8,17.7,18.5,19,18.6,15.9,16.8,16.5,15.9,14.5,13.4,12.7,12.3,12.6,12.3,12.1],
+      data: [9.0,8.8,9.2,10.5,14.0,14.7,14.9,16.2,16.7,17.2,17.5,17.6,17.4,16.9,17.2,16.7,15.9,15.6,15.4,15.1,15.3,15.3,15.8,16.0,16.4,16.1,16.1,16.3,16.5,15.8,15.6,15.3,15.8,17.7,18.5,19,18.6,15.9,16.8,16.5,15.9,14.5,13.4,12.7,12.3,12.6,12.2,12.2],
       borderColor: "blue",
       label: "Temperature (C)",
       yAxisID: 'y1',
@@ -180,7 +180,7 @@ new Chart("hourlyTempChart",
       }
     },
     {
-      data: [8.7,8.5,8.9,10.2,13.6,13.7,13.8,15.1,15.9,16.1,16.6,16.6,16.7,16.4,16.4,15.6,15.2,15.1,15.0,14.7,14.9,14.9,15.3,15.7,15.9,15.6,15.8,16.0,16.2,15.3,15.1,14.9,15.2,15.5,15.4,14.7,15.8,15.0,13.3,12.8,11.9,11.5,11.3,10.7,10.0,10.0,10.0,9.8],
+      data: [8.7,8.5,8.9,10.2,13.6,13.7,13.8,15.1,15.9,16.1,16.6,16.6,16.7,16.4,16.4,15.6,15.2,15.1,15.0,14.7,14.9,14.9,15.3,15.6,15.9,15.6,15.8,16.0,16.2,15.3,15.1,14.9,15.2,15.5,15.4,14.7,15.8,15.0,13.3,12.8,11.9,11.5,11.3,10.7,10.0,10.0,10.0,9.8],
       borderColor: "cyan",
       label: "Dew Point (C)",
       hidden: true,
@@ -216,7 +216,7 @@ new Chart("hourlyHumidityChart",
     labels: xLabels,
     datasets: [
     {
-      data: [98,98,98,98,97,94,93,93,95,93,94,94,96,97,95,93,96,97,97,97,97,97,97,97,97,97,98,98,98,97,97,97,96,87,82,76,84,94,80,79,77,82,87,88,86,84,86,86],
+      data: [98,98,98,98,97,94,93,93,95,93,94,94,96,97,95,93,96,97,97,97,97,97,97,97,97,97,98,98,98,97,97,97,96,87,82,76,84,94,80,79,77,82,87,88,86,84,86,85],
       borderColor: "cyan",
       label: "Rel. Humidity (%)",
       yAxisID: 'y1',
@@ -224,7 +224,7 @@ new Chart("hourlyHumidityChart",
       fill: false
     },
     {
-      data: [8.61,8.55,8.74,9.52,11.71,11.80,11.86,12.80,13.47,13.62,14.05,14.09,14.20,13.96,13.88,13.24,12.95,12.86,12.76,12.53,12.69,12.69,13.01,13.37,13.50,13.29,13.44,13.59,13.74,13.02,12.88,12.69,12.95,13.08,12.97,12.38,13.36,12.73,11.42,11.07,10.45,10.19,10.12,9.77,9.33,9.31,9.30,9.22],
+      data: [8.61,8.55,8.74,9.52,11.71,11.80,11.86,12.80,13.47,13.62,14.05,14.09,14.20,13.96,13.88,13.24,12.95,12.86,12.76,12.53,12.69,12.69,13.01,13.23,13.50,13.29,13.44,13.59,13.74,13.02,12.88,12.69,12.95,13.08,12.97,12.38,13.36,12.73,11.42,11.07,10.45,10.19,10.12,9.77,9.33,9.31,9.29,9.17],
       borderColor: "blue",
       label: "Abs. Humidity (g/m3)",
       yAxisID: 'y2',
@@ -299,7 +299,7 @@ new Chart("hourlyWindChart",
     labels: xLabels,
     datasets: [
     {
-      data: [0.0,0.0,0.0,0.6,3.6,3.9,3.7,6.7,6.4,8.4,7.6,9.2,6.6,7.4,7.1,3.7,0.3,0.1,0.4,0.1,0.2,0.7,2.1,2.6,3.7,1.8,2.5,4.6,7.4,5.8,6.4,4.4,4.0,10.2,12.0,13.6,15.8,11.5,12.1,11.5,10.7,11.5,10.6,5.1,3.6,5.1,4.7,3.0],
+      data: [0.0,0.0,0.0,0.6,3.6,3.9,3.7,6.7,6.4,8.4,7.6,9.2,6.6,7.4,7.1,3.7,0.3,0.1,0.4,0.1,0.2,0.7,2.1,1.3,3.7,1.8,2.5,4.6,7.4,5.8,6.4,4.4,4.0,10.2,12.0,13.6,15.8,11.5,12.1,11.5,10.7,11.5,10.6,5.1,3.6,5.1,4.8,4.7],
       borderColor: "green",
       label: "Average",
       yAxisID: 'y1',
@@ -329,7 +329,7 @@ new Chart("hourlyWindChart",
       },
       rotation: function(context, options) {
         try {
-          const xPointRotation = [68,68,68,248,225,248,225,202,225,202,202,225,248,248,270,248,248,248,248,248,248,248,248,225,225,270,270,225,248,270,248,270,270,248,248,248,248,248,248,248,248,292,292,292,248,248,292,292];
+          const xPointRotation = [68,68,68,248,225,248,225,202,225,202,202,225,248,248,270,248,248,248,248,248,248,248,248,225,225,270,270,225,248,270,248,270,270,248,248,248,248,292,248,248,248,292,292,292,248,248,292,292];
           const index = context.dataIndex;
           return xPointRotation[index] + 90;
         } catch (e) {
@@ -355,7 +355,7 @@ new Chart("hourlyWindChart",
             afterLabel: function (context) {
               try {
                 const index = context.dataIndex;
-                const xDirection = ["ENE","ENE","ENE","WSW","SW","WSW","SW","SSW","SW","SSW","SSW","SW","WSW","WSW","W","WSW","WSW","WSW","WSW","WSW","WSW","WSW","WSW","SW","SW","W","W","SW","WSW","W","WSW","W","W","WSW","WSW","WSW","WSW","WSW","WSW","WSW","WSW","WNW","WNW","WNW","WSW","WSW","WNW","WNW"];
+                const xDirection = ["ENE","ENE","ENE","WSW","SW","WSW","SW","SSW","SW","SSW","SSW","SW","WSW","WSW","W","WSW","WSW","WSW","WSW","WSW","WSW","WSW","WSW","SW","SW","W","W","SW","WSW","W","WSW","W","W","WSW","WSW","WSW","WSW","WNW","WSW","WSW","WSW","WNW","WNW","WNW","WSW","WSW","WNW","WNW"];
                 return 'Direction: ' + xDirection[index];
               } catch (e) {
                 console.log(e);
@@ -389,7 +389,7 @@ new Chart("windPrevalenceChart",
     labels: xLabels,
     datasets: [
     {
-      data: [1,0,0,0,0,0,0,0,0,4,9,33,22,20,8,1],
+      data: [1,0,0,0,0,0,0,0,1,8,15,33,18,15,6,1],
       borderColor: "magenta",
       label: "Wind prevalence (%)",
       tension: 0.4,
@@ -431,6 +431,19 @@ new Chart("windPrevalenceChart",
 <th>Windsurf Energy (>5 knots) GJ</th>
 <th>Precipitation mm</th>
 <th>Accum. Precipitation mm</th>
+</tr>
+<tr>
+<td>2026-12-19</td>
+<td style="background-color: #0099FF;"><span style="color: #ffffff;">12.0</span></td>
+<td>15.7</td>
+<td style="background-color: #00FF73;"><span style="">19.1</span></td>
+<td>7.7</td>
+<td>34.2 <img src="images/Symbol_wind_speed_04.png" alt="WSW" title="WSW" style="width:20px;height:20px;transform:rotate(338deg);"/></td>
+<td>WSW</td>
+<td>1701</td>
+<td>1485</td>
+<td style="background-color: #E8E8FF;"><span style="">2.8 mm</span></td>
+<td>1384.4 mm</td>
 </tr>
 <tr>
 <td>2026-12-18</td>
@@ -828,7 +841,7 @@ new Chart("windPrevalenceChart",
 <canvas id="dailyTempChart"></canvas>
 </div>
 <script>
-var xLabels = ["2026-11-19","2026-11-20","2026-11-21","2026-11-22","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-28","2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18"];
+var xLabels = ["2026-11-19","2026-11-20","2026-11-21","2026-11-22","2026-11-23","2026-11-24","2026-11-25","2026-11-26","2026-11-27","2026-11-28","2026-11-29","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-05","2026-12-06","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-12","2026-12-13","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-19"];
 new Chart("dailyTempChart",
 {
   type: "line",
@@ -836,21 +849,21 @@ new Chart("dailyTempChart",
     labels: xLabels,
     datasets: [
     {
-      data: [12.1,11.2,13.4,12.1,10.5,11.6,11.3,9.2,9,9.8,12,12.2,9.7,9.7,9.5,9.2,9.1,8.4,9.1,9.6,8.2,7.6,4.5,5.7,8.1,7.1,7.1,10.4,9,8.7],
+      data: [12.1,11.2,13.4,12.1,10.5,11.6,11.3,9.2,9,9.8,12,12.2,9.7,9.7,9.5,9.2,9.1,8.4,9.1,9.6,8.2,7.6,4.5,5.7,8.1,7.1,7.1,10.4,9,8.7,12],
       borderColor: "blue",
       label: "Lows",
       tension: 0.4,
       fill: false
     },
     {
-      data: [20.7,19.2,20.5,20.3,19,19,17.8,18.6,18.4,19.4,21.5,18.9,19,19.1,20.2,18.9,19.4,19.4,19.5,20.2,21.7,18.9,18.5,17.8,18.5,18.5,18.9,18.5,16.2,17.8],
+      data: [20.7,19.2,20.5,20.3,19,19,17.8,18.6,18.4,19.4,21.5,18.9,19,19.1,20.2,18.9,19.4,19.4,19.5,20.2,21.7,18.9,18.5,17.8,18.5,18.5,18.9,18.5,16.2,17.8,19.1],
       borderColor: "red",
       label: "Highs",
       tension: 0.4,
       fill: false
     },
     {
-      data: [17,14.93,17.27,15.89,14.12,14.37,14.19,13.55,13.29,14.04,16.12,14.97,13.74,13.91,14.08,14.51,13.58,13.59,13.19,13.7,13.37,12.55,10.96,11.28,12.32,12.01,12.45,13.74,12.06,14.91],
+      data: [17,14.93,17.27,15.89,14.12,14.37,14.19,13.55,13.29,14.04,16.12,14.97,13.74,13.91,14.08,14.51,13.58,13.59,13.19,13.7,13.37,12.55,10.96,11.28,12.32,12.01,12.45,13.74,12.06,14.91,15.67],
       borderColor: "grey",
       label: "Average",
       hidden: true,
@@ -1515,11 +1528,11 @@ new Chart("yearlyTempChart",
 </tr>
 <tr>
 <td>WiFi signal</td>
-<td>Link:50. Level:-60. Noise:-256</td>
+<td>Link:56. Level:-54. Noise:-256</td>
 </tr>
 <tr>
 <td>CPU temperature</td>
-<td>+36.5°C</td>
+<td>+38.1°C</td>
 </tr>
 </table>
 </section>
