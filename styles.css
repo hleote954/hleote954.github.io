@@ -149,6 +149,63 @@ section {
     margin-bottom: 1rem;
 }
 
+.tide-predictions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+}
+
+.tide-card {
+    background: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    padding: 1rem 1.5rem;
+    border-left: 4px solid var(--secondary-color);
+}
+
+.tide-card.daytime {
+    background: linear-gradient(135deg, #fff8dc 0%, #ffe7a3 100%);
+    border-left-color: #e3ad3b;
+}
+
+.tide-card.nighttime {
+    color: #f4f6ff;
+    background: linear-gradient(135deg, #1b2a49 0%, #344c73 100%);
+    border-left-color: #9aaddd;
+}
+
+.tide-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.tide-card.nighttime h3,
+.tide-card.nighttime p {
+    color: #f4f6ff;
+}
+
+.tide-scene {
+    display: block;
+    width: 75%;
+    max-width: 135px;
+    height: auto;
+    margin: 0.5rem 0;
+    border-radius: 6px;
+}
+
+.tide-card p {
+    font-family: 'Consolas', monospace;
+}
+
+.next-moon-phase {
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+    font-weight: 600;
+}
+
 /* ========== Table Styles ========== */
 table {
     width: 100%;
@@ -321,4 +378,3 @@ table[id="tab_top5_days"] td {
 .font-mono {
     font-family: 'Consolas', monospace;
 }
-
