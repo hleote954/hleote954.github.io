@@ -256,15 +256,18 @@ section {
 }
 
 .tide-event-label.low {
-    fill: #166534;
+    fill: #b9f2ce;
 }
 
 .tide-event-label.high.nighttime {
     fill: #ffd166;
 }
 
-.tide-event-label.low.nighttime,
-.tide-event-time.nighttime {
+.tide-event-time.low {
+    fill: #b9f2ce;
+}
+
+.tide-event-time.nighttime:not(.low) {
     fill: #b9f2ce;
 }
 
