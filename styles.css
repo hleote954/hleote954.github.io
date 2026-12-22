@@ -149,52 +149,123 @@ section {
     margin-bottom: 1rem;
 }
 
-.tide-predictions {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 1rem;
-}
-
-.tide-card {
+.tide-chart-container {
     background: var(--card-bg);
     border-radius: 12px;
     box-shadow: var(--shadow);
-    padding: 1rem 1.5rem;
-    border-left: 4px solid var(--secondary-color);
+    padding: 1rem;
+    overflow-x: auto;
 }
 
-.tide-card.daytime {
-    background: linear-gradient(135deg, #fff8dc 0%, #ffe7a3 100%);
-    border-left-color: #e3ad3b;
-}
-
-.tide-card.nighttime {
-    color: #f4f6ff;
-    background: linear-gradient(135deg, #1b2a49 0%, #344c73 100%);
-    border-left-color: #9aaddd;
-}
-
-.tide-card h3 {
-    color: var(--primary-color);
-    margin-bottom: 0.5rem;
-}
-
-.tide-card.nighttime h3,
-.tide-card.nighttime p {
-    color: #f4f6ff;
-}
-
-.tide-scene {
+.tide-chart {
     display: block;
-    width: 75%;
-    max-width: 135px;
+    width: 62.5%;
+    min-width: 0;
     height: auto;
-    margin: 0.5rem 0;
-    border-radius: 6px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.tide-card p {
-    font-family: 'Consolas', monospace;
+.tide-axis-title,
+.tide-axis-label,
+.tide-event-label,
+.tide-event-time {
+    fill: var(--text-primary);
+}
+
+.tide-axis-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tide-axis-label,
+.tide-event-time {
+    font-size: 12px;
+}
+
+.tide-solar-label {
+    fill: #59420b;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.tide-event-label {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.tide-night-background {
+    fill: #1b2a49;
+}
+
+.tide-daylight-background {
+    fill: #fff0bd;
+}
+
+.tide-solar-boundary {
+    stroke: #bd8b19;
+    stroke-width: 1.5;
+    stroke-dasharray: 3 4;
+}
+
+.tide-gridline {
+    stroke: #8797a8;
+    stroke-width: 1;
+    opacity: 0.55;
+}
+
+.tide-axis {
+    stroke: #536779;
+    stroke-width: 1.5;
+}
+
+.tide-curve {
+    fill: none;
+    stroke: #22b8d5;
+    stroke-width: 3;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.tide-event-guide {
+    stroke-width: 1;
+    stroke-dasharray: 4 4;
+    opacity: 0.55;
+}
+
+.tide-event-guide.high {
+    stroke: #d97706;
+}
+
+.tide-event-guide.low {
+    stroke: #15803d;
+}
+
+.tide-event-point.high {
+    fill: #f59e0b;
+    stroke: #92400e;
+}
+
+.tide-event-point.low {
+    fill: #22a05a;
+    stroke: #14532d;
+}
+
+.tide-event-label.high {
+    fill: #92400e;
+}
+
+.tide-event-label.low {
+    fill: #166534;
+}
+
+.tide-event-label.high.nighttime {
+    fill: #ffd166;
+}
+
+.tide-event-label.low.nighttime,
+.tide-event-time.nighttime {
+    fill: #b9f2ce;
 }
 
 .next-moon-phase {
