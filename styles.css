@@ -157,13 +157,59 @@ section {
     overflow-x: auto;
 }
 
+.tide-chart-layout {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
 .tide-chart {
     display: block;
-    width: 78.125%;
+    width: calc(100% - 120px);
+    max-width: 78.125%;
     min-width: 0;
     height: auto;
     margin: 0;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tide-strength-gauge {
+    display: block;
+    flex: 0 0 100px;
+    width: 100px;
+    height: auto;
+    overflow: visible;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.tide-strength-title,
+.tide-strength-value,
+.tide-strength-current {
+    fill: var(--text-primary);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.tide-strength-scale {
+    fill: var(--text-secondary);
+    font-size: 10px;
+}
+
+.tide-strength-track {
+    stroke: rgba(44, 62, 80, 0.25);
+    stroke-width: 1;
+}
+
+.tide-strength-marker-outline {
+    stroke: #ffffff;
+    stroke-width: 6;
+    stroke-linecap: round;
+}
+
+.tide-strength-marker {
+    stroke: #172b4c;
+    stroke-width: 3;
+    stroke-linecap: round;
 }
 
 .tide-axis-title,
@@ -241,6 +287,31 @@ section {
     stroke: #15803d;
 }
 
+.tide-lunar-disc {
+    stroke: #4c3970;
+    stroke-width: 1;
+}
+
+.tide-lunar-lit {
+    fill: #fff4be;
+}
+
+.tide-lunar-outline {
+    fill: none;
+    stroke: #fff4be;
+    stroke-width: 1;
+}
+
+.tide-lunar-label {
+    fill: #553977;
+    stroke: #ffffff;
+    stroke-width: 3;
+    paint-order: stroke;
+    stroke-linejoin: round;
+    font-size: 10px;
+    font-weight: 700;
+}
+
 .tide-event-point.high {
     fill: #f59e0b;
     stroke: #92400e;
@@ -249,6 +320,39 @@ section {
 .tide-event-point.low {
     fill: #22a05a;
     stroke: #14532d;
+}
+
+.tide-marker-group {
+    cursor: pointer;
+    outline: none;
+}
+
+.tide-marker-group:focus .tide-event-point {
+    stroke: #172b4c;
+    stroke-width: 3;
+}
+
+.tide-marker-tooltip {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s ease-in-out;
+}
+
+.tide-marker-group:hover .tide-marker-tooltip,
+.tide-marker-group:focus .tide-marker-tooltip {
+    opacity: 1;
+}
+
+.tide-marker-tooltip rect {
+    fill: #ffffff;
+    stroke: #34495e;
+    stroke-width: 1;
+}
+
+.tide-marker-tooltip text {
+    fill: #1b2a49;
+    font-size: 12px;
+    font-weight: 700;
 }
 
 .tide-event-label.high {
